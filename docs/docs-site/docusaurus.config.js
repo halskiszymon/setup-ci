@@ -24,6 +24,9 @@ const config = {
     locales: ['en'],
   },
 
+  plugins: [require('./plugins/swm-geo')],
+
+
   presets: [
     [
       'classic',
